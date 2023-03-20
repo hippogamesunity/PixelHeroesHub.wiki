@@ -11,5 +11,5 @@ You can create and fill it manually (navigate to Project window, _Create/2D/Spri
 Sure, our asset can generate temporary runtime sprite sheets and Sprite Library Assets. All you need to do is:
 * Navigate to _CharacterBuilder_ component attached to a character
 * Set string equipment names for each layer (pattern is "NAME" or "NAME#FFFFFF:0:0:0" with color and HSV adjustment)
-* Press [Rebuild] on the component
+* Press _Rebuild_ on the component
 * You can do this both from Inspector or from code

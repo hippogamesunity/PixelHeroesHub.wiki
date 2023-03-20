@@ -8,7 +8,7 @@ We just swap sprites with SpriteLibrary and SpriteResolver. You can read more ab
 You can create and fill it manually (navigate to Project window, _Create/2D/Sprite Library Asset_). Or simply use our tool _Window/Pixel Heroes/Sprite Sheet Maker_.
 
 ### Can I change equipment on fly, at runtime?
-* Sure, our asset can generate temporary runtime sprite sheets and Sprite Library Assets. All you need to do is:
+Sure, our asset can generate temporary runtime sprite sheets and Sprite Library Assets. All you need to do is:
 * Navigate to CharacterBuilder component attached to a character
 * Set string equipment names for each layer (pattern is "NAME" or "NAME#FFFFFF:0:0:0" with color and HSV adjustment)
 * Press **Rebuild** on the component

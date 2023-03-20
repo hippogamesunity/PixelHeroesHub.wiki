@@ -1,5 +1,5 @@
 ### What is Pixel Heroes?
-Our asset can create sprite sheets and save them to PNG for futher use.
+Our asset can create sprite sheets and save them to PNG for further use.
 
 ### How does animation work?
 We just swap sprites with SpriteLibrary and SpriteResolver. You can read more about these features on Unity [website](https://docs.unity3d.com/Packages/com.unity.2d.animation@3.0/api/UnityEngine.Experimental.U2D.Animation.html). All animation transitions are controlled by animation parameters, you can refer to `Animation/Controller` for more details.

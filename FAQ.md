@@ -2,14 +2,17 @@
 Our asset can create sprite sheets and save them to PNG for futher use.
 
 ### How does animation work?
-We just swap sprites with SpriteLibrary and SpriteResolver. You can read more about these features on Unity [website](https://docs.unity3d.com/Packages/com.unity.2d.animation@3.0/api/UnityEngine.Experimental.U2D.Animation.html). All animation transitions are controlled by animation parameters, you can refer to _Animation/Controller_ for more details.
+We just swap sprites with SpriteLibrary and SpriteResolver. You can read more about these features on Unity [website](https://docs.unity3d.com/Packages/com.unity.2d.animation@3.0/api/UnityEngine.Experimental.U2D.Animation.html). All animation transitions are controlled by animation parameters, you can refer to `Animation/Controller` for more details.
 
 ### How can I create Sprite Library Asset?
-You can create and fill it manually (navigate to Project window, _Create/2D/Sprite Library Asset_). Or simply use our tool _Window/Pixel Heroes/Sprite Sheet Maker_.
+You can create and fill it manually (navigate to Project window, `Create/2D/Sprite Library Asset`). Or simply use our tool `Window/Pixel Heroes/Sprite Sheet Maker`.
 
 ### Can I change equipment on fly, at runtime?
 Sure, our asset can generate temporary runtime sprite sheets and Sprite Library Assets. All you need to do is:
-* Navigate to _CharacterBuilder_ component attached to a character
+* Navigate to `CharacterBuilder` component attached to a character
 * Set string equipment names for each layer (pattern is "NAME" or "NAME#FFFFFF:0:0:0" with color and HSV adjustment)
-* Press _Rebuild_ on the component
+* Press `Rebuild` on the component
 * You can do this both from Inspector or from code
+
+### Can I add my own arts?
+Yes, you can create sprite sheets and save PNG to `Sprites` folder. Then select `Resources\SpriteCollection` and press `Refresh` on it.

@@ -9,7 +9,7 @@ You can create and fill it manually (navigate to Project window, _Create/2D/Spri
 
 ### Can I change equipment on fly, at runtime?
 Sure, our asset can generate temporary runtime sprite sheets and Sprite Library Assets. All you need to do is:
-* Navigate to CharacterBuilder component attached to a character
+* Navigate to _CharacterBuilder_ component attached to a character
 * Set string equipment names for each layer (pattern is "NAME" or "NAME#FFFFFF:0:0:0" with color and HSV adjustment)
 * Press **Rebuild** on the component
 * You can do this both from Inspector or from code

@@ -23,3 +23,6 @@ Yes, you can create sprite sheets and save PNG to `Sprites` folder. Then select 
 
 ### Can I use saved sprite sheets with other game engines?
 Yes, you can. Move files to your project and configure slicing. If you need an example of slicing, please refer to `Sprites/Example.png`.
+
+### Can Pixel Heroes Editor work with other (custom) sprite sheet formats?
+Unfortunately, no. There are many specific code parts that depend on current slicing.

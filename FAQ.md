@@ -5,7 +5,7 @@ Our asset can create sprite sheets and save them to PNG for further use.
 We just swap sprites with SpriteLibrary and SpriteResolver. You can read more about these features on Unity [website](https://docs.unity3d.com/Packages/com.unity.2d.animation@3.0/api/UnityEngine.Experimental.U2D.Animation.html). All animation transitions are controlled by animation parameters, you can refer to `Animation/Controller` for more details.
 
 ### How can I create Sprite Library Asset?
-You can create and fill it manually (navigate to Project window, `Create/2D/Sprite Library Asset`). Or simply use our tool `Window/Pixel Heroes/Sprite Sheet Maker`.
+You can create and fill it manually (navigate to Project window, `Create/2D/Sprite Library Asset`). Or simply use our tool `Window/Pixel Heroes/Sprite Library Setup`.
 
 ### Can I change equipment on fly, at runtime?
 Sure, our asset can generate temporary runtime sprite sheets and Sprite Library Assets. All you need to do is:

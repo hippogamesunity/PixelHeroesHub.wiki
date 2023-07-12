@@ -20,3 +20,6 @@ Sure, our asset can generate temporary runtime sprite sheets and Sprite Library 
 
 ### Can I add my own arts?
 Yes, you can create sprite sheets and save PNG to `Sprites` folder. Then select `Resources\SpriteCollection` and press `Refresh` on it.
+
+### Can I use saved sprite sheets with other game engines?
+Yes, you can. Move files to your project and configure slicing. If you need an example of slicing, please refer to `Sprites/Example.png`.

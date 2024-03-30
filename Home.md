@@ -7,7 +7,7 @@ You can build customized characters and then save them as PNG sprite sheets. You
 ### Animation
 We use `SpriteLibrary` and `SpriteResolver` from Unity's `2D Animation` package to swap sprites, you can refer to Unity website to learn more. You will find animation clips inside `Animation\Character` folder.
 
-### Buulding character controls system
+### Building character controls system
 You can use Unity's built-in component `CharacterController` (refer to Unity website for documentation). If you want to use `CharacterController`, you should use 3D colliders in your game (there is no CharacterController2D alternative). Refer to `CharacterControls.cs` example script to learn how to control characters.
 
 ### Building characters at runtime (on the fly)

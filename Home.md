@@ -1,5 +1,6 @@
 Welcome to the PixelHeroesHub wiki!
 
+### How to use
 To start using our asset, download and import it with `Package Manager`, then open `CharacterEditor` scene and press `Play`.
 You can build customized characters and then save them as PNG sprite sheets. You can use sprite sheets with Unity or other game engines.
 

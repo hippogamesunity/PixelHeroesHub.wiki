@@ -10,6 +10,12 @@ We use `SpriteLibrary` and `SpriteResolver` from Unity's `2D Animation` package 
 ### Buulding character controls system
 You can use Unity's built-in component `CharacterController` (refer to Unity website for documentation). If you want to use `CharacterController`, you should use 3D colliders in your game (there is no CharacterController2D alternative). Refer to `CharacterControls.cs` example script to learn how to control characters.
 
+### Building characters at runtime (on the fly)
+Our asset can generate temporary runtime sprite sheets and `Sprite Library Asset`. All you need to do is:
+* Navigate to CharacterBuilder component attached to a character
+* Set string equipment names for each layer (pattern is "NAME" or "NAME#FFFFFF:0:0:0" with color and HSV adjustment)
+* Press Rebuild on the component (you can do this both from Inspector or from code)
+
 ### Dust particles
 When character runs on jumps, you can play dust effects based on sprite sheets. You will find dust animation clips inside `Animation\Dust` folder. Refer to `PlayDust` method inside CharacterControls.cs to learn how to create dust effects.
 

@@ -1,4 +1,4 @@
-Welcome to the PixelHeroesHub wiki!
+Welcome to the PixelHeroesHub wiki! Are you looking for [FAQ](https://github.com/hippogamesunity/PixelHeroesHub/wiki/FAQ)? More detailed documentation will appear soon.
 
 ### How to use
 To start using our asset, download and import it with `Package Manager`, then open `CharacterEditor` scene and press `Play`.
@@ -12,5 +12,3 @@ You can use Unity's built-in component `CharacterController` (refer to Unity web
 
 ### Dust particles
 When character runs on jumps, you can play dust effects based on sprite sheets. You will find dust animation clips inside `Animation\Dust` folder. Refer to `PlayDust` method inside CharacterControls.cs to learn how to create dust effects.
-
-Are you looking for [FAQ](https://github.com/hippogamesunity/PixelHeroesHub/wiki/FAQ)? More detailed documentation will appear soon.

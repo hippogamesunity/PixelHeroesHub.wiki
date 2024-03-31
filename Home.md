@@ -8,7 +8,7 @@ You can build customized characters and then save them as PNG sprite sheets. You
 We use `SpriteLibrary` and `SpriteResolver` from Unity's `2D Animation` package to swap sprites, you can refer to Unity website to learn more. You will find animation clips inside `Animation\Character` folder.
 
 ### Building character controls system
-You can use Unity's built-in component `CharacterController` (refer to Unity website for documentation). If you want to use `CharacterController`, you should use 3D colliders in your game (there is no CharacterController2D alternative). Refer to `CharacterControls.cs` example script to learn how to control characters. Alternatively, you can write your own CharacterController2D or use [this](https://github.com/Brackeys/2D-Character-Controller/blob/master/CharacterController2D.cs).
+You can use Unity's built-in component `CharacterController` (refer to Unity website for documentation). If you want to use `CharacterController`, you should use 3D colliders in your game (there is no CharacterController2D alternative). Refer to `CharacterControls.cs` example script to learn how to control characters. Alternatively, you can write your own CharacterController2D or use [this](https://github.com/Brackeys/2D-Character-Controller).
 
 ### Building characters at runtime (on the fly)
 Our asset can generate temporary runtime sprite sheets and `Sprite Library Asset`. All you need to do is:

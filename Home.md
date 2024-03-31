@@ -18,8 +18,8 @@ Our asset can generate temporary runtime sprite sheets and `Sprite Library Asset
 
 You can do this both from Inspector or from code.
 
-### Dust particles
-When character runs on jumps, you can play dust effects based on sprite sheets. You will find dust animation clips inside `Animation\Dust` folder. Refer to `PlayDust` method inside CharacterControls.cs to learn how to create dust effects.
+### Sprite effects (dust, fire muzzle and other)
+When character runs on jumps, you can play dust effects based on sprite sheets. You will find dust animation clips inside `Animation\SpriteEffect` folder. Refer to `PlaySpriteEffect` method inside CharacterControls.cs to learn how to create sprite effects.
 
 ### Firearms
 When making a game with Unity, you may want to additionaly rotate a firearm, or implement shooting/recoil animation from any animation state (for example when jumping or crouching). This is possible with `Detached` firearm, when it has a separate `Sprite Renderer` that you can fully control (it's not baked to the main sprite sheet). If you want to use sprite sheets only, or if you use another game engine, you should use `Attached` firearms that are merged with the main sprite sheet. To switch firearm modes use `Detached Firearm` toogle on the main `Character` script.

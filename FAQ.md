@@ -8,7 +8,7 @@ We just swap sprites with SpriteLibrary and SpriteResolver. You can read more ab
 Use our tool `Window/Pixel Heroes/Sprite Sheet Slicer`.
 
 ### How can I create Sprite Library Asset?
-Create Sprite Library Asset (navigate to `Project` window > right mouse click > `Create/2D/Sprite Library Asset`). Then use our tool `Window/Pixel Heroes/Sprite Library Setup`.
+Create Sprite Library Asset (navigate to `Project` window > right mouse click > `Create/2D/Sprite Library Asset`). Then use our tool `Window/Pixel Heroes/Sprite Library Builder` to fill `Sprite Library Asset` with sprites from a selected sprite sheet.
 
 ### Can I change equipment on fly, at runtime?
 Sure, our asset can generate temporary runtime sprite sheets and Sprite Library Assets. All you need to do is:

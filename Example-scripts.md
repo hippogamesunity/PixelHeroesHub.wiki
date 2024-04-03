@@ -1,4 +1,4 @@
-Example scripts are located in `PixelHeroes/Common/Scripts/ExampleScripts`. Please note that each game is unique, and you may use these scripts as is or modify them to fit your needs. Anyway, **we don't provide support for example scripts**. You'll find documentation on this scripts on this page.
+Example scripts are located in `PixelHeroes/Common/Scripts/ExampleScripts`. Please note that each game is unique, and you may use these scripts as is or modify them to fit your needs. Anyway, **we don't provide support for example scripts**. You'll find documentation on these scripts on this page.
 
 ### Basics
 At first, you need to learn about `Collider2D` and `Rigidbody2D`. `Collider2D` represents object bounds and shape, while `Rigidbody2D` represents physical features like mass and gravity. Considering you're making a 2D game, it's better to use 2D colliders and rigidbodies. But you can also use regular 3D `Collider` and `Rigidbody` if needed. Please refer to Unity website for documentation.

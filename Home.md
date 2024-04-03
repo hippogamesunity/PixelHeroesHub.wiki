@@ -7,7 +7,7 @@ You can build customized characters and then save them as PNG sprite sheets. You
 ### Animation
 We use `SpriteLibrary` and `SpriteResolver` from Unity's `2D Animation` package to swap sprites, you can refer to Unity website to learn more. You will find animation clips inside `Animation\Character` folder.
 
-### Building character controls system
+### Character controls
 Please refer to [Exaple scripts](https://github.com/hippogamesunity/PixelHeroesHub/wiki/Example-scripts) to learn more about implementing character controls.
 
 ### Building characters at runtime (on the fly)

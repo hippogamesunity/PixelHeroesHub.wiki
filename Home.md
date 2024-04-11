@@ -13,7 +13,7 @@ Please refer to [Example scripts](https://github.com/hippogamesunity/PixelHeroes
 ### Building characters at runtime (on the fly)
 Our asset can generate temporary runtime sprite sheets and `Sprite Library Asset`. All you need to do is:
 * Navigate to `CharacterBuilder` component attached to a character
-* Set string equipment names for each layer (pattern is "NAME" or "NAME#FFFFFF:0:0:0" with color and HSV adjustment)
+* Set string equipment names for each layer (the pattern is "NAME" or "NAME#FFFFFF:0:0:0" with color and HSV adjustment)
 * Press Rebuild on the component
 
 You can do this both from Inspector or from code.

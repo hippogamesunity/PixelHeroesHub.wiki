@@ -5,10 +5,10 @@ To start using our asset, download and import it with `Package Manager`, then op
 You can build customized characters and then save them as PNG sprite sheets. You can use sprite sheets with Unity or other game engines.
 
 ### Animation
-We use `SpriteLibrary` and `SpriteResolver` from Unity's `2D Animation` package to swap sprites, you can refer to Unity website to learn more. You will find animation clips inside `Animation\Character` folder.
+We use `SpriteLibrary` and `SpriteResolver` from Unity's `2D Animation` package to swap sprites, you can refer to Unity website to learn more. You will find animation clips inside `Animation/Character` folder.
 
 ### Character controls
-Please refer to [Exaple scripts](https://github.com/hippogamesunity/PixelHeroesHub/wiki/Example-scripts) to learn more about implementing character controls.
+Please refer to [Example scripts](https://github.com/hippogamesunity/PixelHeroesHub/wiki/Example-scripts) to learn more about implementing character controls.
 
 ### Building characters at runtime (on the fly)
 Our asset can generate temporary runtime sprite sheets and `Sprite Library Asset`. All you need to do is:

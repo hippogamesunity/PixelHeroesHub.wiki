@@ -19,8 +19,10 @@ Our asset can generate temporary runtime sprite sheets and `Sprite Library Asset
 You can do this both from Inspector or from code.
 
 ### Sprite sheet format
-1 row = 1 animation clip: Idle, Ready, Run, Crawl, Climb, Jump, Push, Jab, Slash, Shot, Fire, Block, Death, Roll.
-Cell size: 64x64, pivot: (0.5, 0.125).
+* 1 row = 1 animation clip
+* Clips: Idle, Ready, Run, Crawl, Climb, Jump, Push, Jab, Slash, Shot, Fire, Block, Death, Roll.
+* Cell size: 64x64
+* Pivot: (0.5, 0.125)
 
 ### Sprite effects (dust, fire muzzle and other)
 When character runs on jumps, you can play dust effects based on sprite sheets. You will find animation clips for effects inside `Common/Animation/SpriteEffect` folder. Refer to `CreateSpriteEffect` method of 'EffectManager' scriptable object to learn how to create sprite effects. When creating fire muzzles, you can use `Character.Firearm.FireMuzzlePosition` to get the offset or `Character.Firearm.FireMuzzle` transform.

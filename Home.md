@@ -1,8 +1,18 @@
 Welcome to the PixelHeroesHub wiki! Are you looking for [FAQ](https://github.com/hippogamesunity/PixelHeroesHub/wiki/FAQ)? More detailed documentation will appear soon.
 
 ### How to use
-To start using our asset, download and import it with `Package Manager`, then open `CharacterEditor` scene and press `Play`.
-You can build customized characters and then save them as PNG sprite sheets. You can use sprite sheets with Unity or other game engines.
+- Import `Pixel Heroes Editor` with `Package Manager`
+- Open `Assets/PixelFantasy/PixelHeroes/FantasyHeroes/CharacterEditor` scene
+- Press `Play`
+- Customize the character
+- Press `Save PNG` and save the character to any location inside the `Assets` folder
+- When promted, press `Yes` to create a `Sprite Library Asset` for the generated sprite sheet
+- Now you can copy the `Charcter` prefab to your game scene (or instantiate it at runtime)
+- Select `Character/Body`, find the `Sprite Library` component and assign the `Sprite Library Asset` generated previousely
+- To play animations from code, use the `Character Animation` component attached to `Character` (for example, `character.GetComponent<CharacterAnimation>().Run()`)
+
+_Altarnatively, you can build characters on the fly without saving PNG sprite sheets. Just refer to the section below._
+_You can also use sprite sheets with other game engines._
 
 ### Animation
 We use `SpriteLibrary` and `SpriteResolver` from Unity's `2D Animation` package to swap sprites, you can refer to Unity website to learn more. You will find animation clips inside `PixelHeroes/Common/Animation/Character` folder.
